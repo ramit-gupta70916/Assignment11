@@ -1,0 +1,16 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial;
+}
+
+.container {
+    margin-top: 30px;
+}
+
+table {
+    background: white;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
